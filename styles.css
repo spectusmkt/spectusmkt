@@ -162,6 +162,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 420px) { .aud-switch__label { width: 100%; padding: 6px 12px 8px; } .aud-switch { border-radius: 20px; } }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); animation: pulse 2s infinite; }
 @keyframes pulse { 50% { opacity: .4; } }
+.hero__eyebrow { display: block; margin-bottom: 16px; color: var(--accent); }
 .hero h1 { font-size: clamp(36px, 4.8vw, 62px); font-weight: 600; }
 .hero h1 em { font-style: normal; color: var(--accent); }
 .lead { font-size: clamp(17px, 1.6vw, 20px); color: var(--muted); margin-top: 24px; max-width: 560px; }
