@@ -162,6 +162,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 420px) { .aud-switch__label { width: 100%; padding: 6px 12px 8px; } .aud-switch { border-radius: 20px; } }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); animation: pulse 2s infinite; }
 @keyframes pulse { 50% { opacity: .4; } }
+.hero__eyebrow { display: block; margin-bottom: 16px; color: var(--accent); }
 .hero h1 { font-size: clamp(36px, 4.8vw, 62px); font-weight: 600; }
 .hero h1 em { font-style: normal; color: var(--accent); }
 .lead { font-size: clamp(17px, 1.6vw, 20px); color: var(--muted); margin-top: 24px; max-width: 560px; }
@@ -203,7 +204,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .float-card__k { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); font-weight: 700; }
 .float-card__v { font-weight: 700; font-size: 15px; }
 .float-card--a { left: -36px; top: -18px; animation: float 6s ease-in-out infinite; }
-.float-card--b { right: -24px; bottom: 10%; max-width: 280px; animation: float 7s ease-in-out infinite reverse; }
+.float-card--b { right: -24px; bottom: -24px; animation: float 7s ease-in-out infinite reverse; }
+.float-card--b .float-card__v { white-space: nowrap; }
 .js-quotes > span { transition: opacity .45s ease, transform .45s ease; }
 .js-quotes.is-swapping > span { opacity: 0; transform: translateY(6px); }
 @keyframes float { 50% { transform: translateY(-10px); } }
@@ -213,13 +215,13 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .hero__grid { grid-template-columns: 1fr; gap: 48px; }
   .hero__media { max-width: 460px; margin: 0 auto; width: 100%; }
   .float-card--a { left: -8px; }
-  .float-card--b { right: -8px; }
+  .float-card--b { right: -8px; bottom: -24px; }
   /* mobile: foto logo depois da headline */
   .hero__grid { display: flex; flex-direction: column; gap: 0; }
   .hero__copy { display: contents; }
   .aud-switch { order: 1; align-self: flex-start; }
   .hero__head { order: 2; }
-  .hero__media { order: 3; margin-top: 28px; }
+  .hero__media { order: 3; margin-top: 28px; margin-bottom: 24px; }
   .hero__lead { order: 4; }
   .hero__ctas { order: 5; }
   .hero__trust { order: 6; }
@@ -228,6 +230,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .hero__ctas .btn { width: 100%; }
   .float-card { padding: 10px 14px; }
   .float-card__v { font-size: 13px; }
+  .float-card--b .float-card__v { white-space: normal; }
 }
 
 /* ---------- Dor e solução ---------- */
