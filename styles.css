@@ -214,13 +214,13 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .hero__grid { grid-template-columns: 1fr; gap: 48px; }
   .hero__media { max-width: 460px; margin: 0 auto; width: 100%; }
   .float-card--a { left: -8px; }
-  .float-card--b { right: -8px; }
+  .float-card--b { right: -8px; bottom: -24px; }
   /* mobile: foto logo depois da headline */
   .hero__grid { display: flex; flex-direction: column; gap: 0; }
   .hero__copy { display: contents; }
   .aud-switch { order: 1; align-self: flex-start; }
   .hero__head { order: 2; }
-  .hero__media { order: 3; margin-top: 28px; }
+  .hero__media { order: 3; margin-top: 28px; margin-bottom: 24px; }
   .hero__lead { order: 4; }
   .hero__ctas { order: 5; }
   .hero__trust { order: 6; }
