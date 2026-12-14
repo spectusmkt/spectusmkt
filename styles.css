@@ -204,7 +204,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .float-card__k { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); font-weight: 700; }
 .float-card__v { font-weight: 700; font-size: 15px; }
 .float-card--a { left: -36px; top: -18px; animation: float 6s ease-in-out infinite; }
-.float-card--b { right: -24px; bottom: 10%; max-width: 280px; animation: float 7s ease-in-out infinite reverse; }
+.float-card--b { right: -24px; bottom: -24px; animation: float 7s ease-in-out infinite reverse; }
+.float-card--b .float-card__v { white-space: nowrap; }
 .js-quotes > span { transition: opacity .45s ease, transform .45s ease; }
 .js-quotes.is-swapping > span { opacity: 0; transform: translateY(6px); }
 @keyframes float { 50% { transform: translateY(-10px); } }
@@ -229,6 +230,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .hero__ctas .btn { width: 100%; }
   .float-card { padding: 10px 14px; }
   .float-card__v { font-size: 13px; }
+  .float-card--b .float-card__v { white-space: normal; }
 }
 
 /* ---------- Dor e solução ---------- */
